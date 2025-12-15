@@ -1,0 +1,38 @@
+h1{
+    background-color: aqua;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+form{
+    background-color: aliceblue;   
+    height: 450px;
+    width: 300px;
+    margin-left: 40%;
+    border: 2px solid black;
+    border-radius: 5px;
+}
+label{
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 800;
+}
+input{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 10%;
+    width: 80%;
+    border: 2px solid blue;
+    border-radius: 5px;
+}
+.submit{
+    margin-top: 5px;
+    background-color: blue;
+    font-size: 15px;
+    font-weight: 100;
+    border: 2px solid black;
+    color: white;
+}
